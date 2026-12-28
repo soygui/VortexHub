@@ -910,7 +910,7 @@ cn.npcRemoving=W.DescendantRemoving:Connect(function(o)if CNPCs[o]then CNPCs[o]=
 local THEME_BORDERS={
 	Orion={Color3.fromRGB(0,255,255),Color3.fromRGB(52,152,219),Color3.fromRGB(140,225,255)},
 	Vampiro={Color3.fromRGB(255,40,70),Color3.fromRGB(160,0,25),Color3.fromRGB(255,120,130)},
-	Tóxico={Color3.fromRGB(57,255,20),Color3.fromRGB(0,180,90),Color3.fromRGB(185,255,120)},
+	Toxico={Color3.fromRGB(57,255,20),Color3.fromRGB(0,180,90),Color3.fromRGB(185,255,120)},
 	Ametista={Color3.fromRGB(190,90,255),Color3.fromRGB(115,30,195),Color3.fromRGB(235,175,255)},
 	Ouro={Color3.fromRGB(255,215,0),Color3.fromRGB(210,140,0),Color3.fromRGB(255,245,165)},
 	Sakura={Color3.fromRGB(255,153,204),Color3.fromRGB(230,70,150),Color3.fromRGB(255,215,235)},
